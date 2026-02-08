@@ -1,0 +1,17 @@
+{
+  "ubicaciones": [
+    {
+      "id": "almacen",
+      "nombre": "Almacén",
+      "direccion": "CRA 15 #13-28 BARRIO ARGELIA",
+      "googleMapsQuery": "CRA 15 #13-28 BARRIO ARGELIA, Sabana de Torres, Santander, Colombia"
+    },
+    {
+      "id": "taller",
+      "nombre": "Taller",
+      "direccion": "CRA 20 #14 ARGELIA",
+      "googleMapsQuery": "CRA 20 #14 ARGELIA, Sabana de Torres, Santander, Colombia",
+      "googleMapsUrl": "https://www.google.com/maps/place/MULTISERVICIOS+INDUSTRIALES+GOMEZ+REATIGA+S.A.S+-+MIGRE+ING+S.A.S./@7.3925548,-73.499093,3a,75y,341.96h,78.26t/data=!3m7!1e1!3m5!1sAUIlCvfyqXlVCFC_wflwAA!2e0!6shttps:%2F%2Fstreetviewpixels-pa.googleapis.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D11.742093409667362%26panoid%3DAUIlCvfyqXlVCFC_wflwAA%26yaw%3D341.9563449086135!7i16384!8i8192!4m14!1m7!3m6!1s0x8e42ab6af9bab8b1:0x94cf4b875707556d!2sMULTISERVICIOS+INDUSTRIALES+GOMEZ+REATIGA+S.A.S+-+MIGRE+ING+S.A.S.!8m2!3d7.3925564!4d-73.4992132!16s%2Fg%2F11h58zq8j0!3m5!1s0x8e42ab6af9bab8b1:0x94cf4b875707556d!8m2!3d7.3925564!4d-73.4992132!16s%2Fg%2F11h58zq8j0?hl=es-ES&entry=ttu&g_ep=EgoyMDI2MDIwNC4wIKXMDSoASAFQAw%3D%3D"
+    }
+  ]
+}

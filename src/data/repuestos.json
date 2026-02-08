@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "nombre": "O-rings",
+    "descripcion": "Sellos para aplicaciones hidráulicas y neumáticas en diversas medidas.",
+    "ejemplos": ["NBR (caucho)", "Viton", "Silicona", "Medidas estándar y por muestra"]
+  },
+  {
+    "id": 2,
+    "nombre": "Tornillería",
+    "descripcion": "Tornillos, tuercas y arandelas para mantenimiento industrial y automotriz.",
+    "ejemplos": ["Tornillos hexagonales", "Tuercas autoblocantes", "Arandelas planas y de presión", "Grados y medidas variadas"]
+  },
+  {
+    "id": 3,
+    "nombre": "Lujos",
+    "descripcion": "Accesorios y complementos de mantenimiento (según disponibilidad).",
+    "ejemplos": ["Abrazaderas", "Cintas", "Selladores", "Accesorios varios"]
+  },
+  {
+    "id": 4,
+    "nombre": "Bandas",
+    "descripcion": "Bandas para transmisión y uso automotriz/industrial.",
+    "ejemplos": ["Bandas en V", "Bandas industriales", "Bandas por referencia", "Bandas por medida"]
+  },
+  {
+    "id": 5,
+    "nombre": "Rodamientos",
+    "descripcion": "Rodamientos para maquinaria, equipos y aplicaciones automotrices.",
+    "ejemplos": ["Rígidos de bolas", "Cónicos", "Aguja", "Por referencia o medida"]
+  },
+  {
+    "id": 6,
+    "nombre": "Sellos y retenes",
+    "descripcion": "Retenes, sellos y componentes de sellado para ejes y sistemas.",
+    "ejemplos": ["Retenes de aceite", "Sellos por medida", "Guardapolvos", "Sellos para bombas"]
+  },
+  {
+    "id": 7,
+    "nombre": "Lubricantes",
+    "descripcion": "Aceites, grasas y productos para mantenimiento preventivo.",
+    "ejemplos": ["Grasas multipropósito", "Aceites por aplicación", "Aditivos", "Limpiadores (según disponibilidad)"]
+  },
+  {
+    "id": 8,
+    "nombre": "Eléctricos",
+    "descripcion": "Componentes eléctricos y accesorios para vehículos/equipos.",
+    "ejemplos": ["Bombillos", "Conectores", "Cintas aislantes", "Relés / fusibles (según disponibilidad)"]
+  },
+  {
+    "id": 9,
+    "nombre": "Consumibles de taller",
+    "descripcion": "Insumos para procesos de taller: soldadura, limpieza y montaje.",
+    "ejemplos": ["Discos de corte/desbaste", "Cepillos", "Lijas", "Consumibles varios"]
+  },
+  {
+    "id": 10,
+    "nombre": "Empaques",
+    "descripcion": "Empaques y materiales para sellado y montaje.",
+    "ejemplos": ["Empaques por muestra", "Láminas para empaque", "Cintas y sellos", "Juntas (según disponibilidad)"]
+  },
+  {
+    "id": 11,
+    "nombre": "Filtros",
+    "descripcion": "Filtros para mantenimiento de equipos y vehículos.",
+    "ejemplos": ["Filtro de aceite", "Filtro de aire", "Filtro de combustible", "Según referencia"]
+  },
+  {
+    "id": 12,
+    "nombre": "Misceláneos",
+    "descripcion": "Repuestos y accesorios variados para resolver urgencias de mantenimiento.",
+    "ejemplos": ["Mangueras y conexiones", "Abrazaderas y uniones", "Accesorios hidráulicos (según disponibilidad)", "Suministros varios"]
+  }
+]

@@ -1,0 +1,174 @@
+[
+  {
+    "id": 1,
+    "categoria": "Torno",
+    "titulo": "Trabajo de torno: fabricación de pieza",
+    "detalle": "Fabricación y mecanizado de componentes según medida y uso industrial.",
+    "imagen": "/galeria/torno-01.png",
+    "alt": "Trabajo de torno: pieza mecanizada en proceso",
+    "incluye": [
+      "Toma de medidas y verificación",
+      "Mecanizado en torno",
+      "Ajuste final y acabado",
+      "Control dimensional básico"
+    ]
+  },
+  {
+    "id": 2,
+    "categoria": "Torno",
+    "titulo": "Ajustes y desbastes de precisión",
+    "detalle": "Corrección de tolerancias, desbaste y ajuste para ensamble confiable.",
+    "imagen": "/galeria/torno-02.png",
+    "alt": "Torno: ajuste y desbaste de componente metálico",
+    "incluye": [
+      "Desbaste y refrentado",
+      "Ajuste por tolerancia",
+      "Verificación de concentricidad",
+      "Recomendación de material (si aplica)"
+    ]
+  },
+  {
+    "id": 3,
+    "categoria": "Soldadura",
+    "titulo": "Soldadura especial (aluminio / bronce / acero)",
+    "detalle": "Soldaduras especiales con enfoque en resistencia, presentación y durabilidad.",
+    "imagen": "/galeria/soldadura-01.png",
+    "alt": "Soldadura especial sobre componente metálico",
+    "incluye": [
+      "Preparación de superficie",
+      "Soldadura según material",
+      "Refuerzo en puntos críticos",
+      "Limpieza y acabado"
+    ],
+    "nota": "Tipo de soldadura sujeto a evaluación del material y la pieza."
+  },
+  {
+    "id": 4,
+    "categoria": "Repuestos",
+    "titulo": "Repuestos industriales y consumibles",
+    "detalle": "Surtido de repuestos para mantenimiento y operación industrial.",
+    "imagen": "/galeria/repuestos-01.png",
+    "alt": "Repuestos industriales organizados en almacén",
+    "incluye": [
+      "Asesoría para identificar referencia",
+      "Alternativas por medida o equivalencia",
+      "Recomendación de instalación básica"
+    ],
+    "nota": "Stock sujeto a disponibilidad."
+  },
+  {
+    "id": 5,
+    "categoria": "Torno",
+    "titulo": "Reconstrucción de ejes y bujes",
+    "detalle": "Recuperación y reconstrucción para extender la vida útil de componentes.",
+    "imagen": "/galeria/torno-03.png",
+    "alt": "Reconstrucción de eje o buje con mecanizado",
+    "incluye": [
+      "Diagnóstico del desgaste",
+      "Recuperación por mecanizado",
+      "Ajuste para ensamble",
+      "Revisión final de funcionamiento"
+    ],
+    "nota": "La viabilidad depende del estado de la pieza y su material."
+  },
+  {
+    "id": 6,
+    "categoria": "Soldadura",
+    "titulo": "Soldadura de penetración y presentación",
+    "detalle": "Uniones con penetración controlada y acabado limpio para piezas exigentes.",
+    "imagen": "/galeria/soldadura-02.png",
+    "alt": "Soldadura con penetración y presentación en componente",
+    "incluye": [
+      "Alineación y punteo",
+      "Control de penetración",
+      "Acabado y presentación",
+      "Inspección visual"
+    ]
+  },
+  {
+    "id": 7,
+    "categoria": "Soldadura",
+    "titulo": "Soldaduras especiales (plata / reparaciones finas)",
+    "detalle": "Reparaciones finas y uniones especiales según aplicación y material.",
+    "imagen": "/galeria/soldadura-03.png",
+    "alt": "Soldadura especial aplicada a pieza de precisión",
+    "incluye": [
+      "Evaluación de fisuras",
+      "Preparación precisa del área",
+      "Soldadura especial según necesidad",
+      "Acabado final"
+    ],
+    "nota": "Aplicable cuando la pieza requiere alta precisión o reparación delicada."
+  },
+  {
+    "id": 8,
+    "categoria": "Radiadores",
+    "titulo": "Arreglo de radiadores",
+    "detalle": "Reparación y mantenimiento de radiadores para equipos y vehículos.",
+    "imagen": "/galeria/radiadores-01.png",
+    "alt": "Radiador en proceso de reparación",
+    "incluye": [
+      "Revisión de fugas",
+      "Reparación de puntos críticos",
+      "Prueba básica de estanqueidad",
+      "Recomendaciones de mantenimiento"
+    ]
+  },
+  {
+    "id": 9,
+    "categoria": "Mecánica",
+    "titulo": "Mecánica (carro pesado y liviano)",
+    "detalle": "Mantenimiento y reparaciones mecánicas con enfoque en confiabilidad.",
+    "imagen": "/galeria/mecanica-01.png",
+    "alt": "Servicio de mecánica en vehículo pesado o liviano",
+    "incluye": [
+      "Diagnóstico inicial",
+      "Mantenimiento preventivo/correctivo",
+      "Revisión de componentes principales",
+      "Entrega con recomendaciones"
+    ],
+    "nota": "Alcance sujeto a inspección y disponibilidad de repuestos."
+  },
+  {
+    "id": 10,
+    "categoria": "Remache",
+    "titulo": "Remache de bandas",
+    "detalle": "Remache y ajuste de bandas para uso industrial y automotriz.",
+    "imagen": "/galeria/remache-01.png",
+    "alt": "Remache de bandas en proceso",
+    "incluye": [
+      "Inspección de banda",
+      "Remache y alineación",
+      "Ajuste para funcionamiento",
+      "Revisión final"
+    ]
+  },
+  {
+    "id": 11,
+    "categoria": "Repuestos",
+    "titulo": "Repuestos para mantenimiento (sellos, rodamientos, tornillería)",
+    "detalle": "Suministro de repuestos comunes para operación y mantenimiento.",
+    "imagen": "/galeria/repuestos-02.png",
+    "alt": "Repuestos de mantenimiento: sellos, rodamientos y tornillería",
+    "incluye": [
+      "Identificación por medida/referencia",
+      "Opciones equivalentes",
+      "Asesoría para selección"
+    ],
+    "nota": "Stock sujeto a disponibilidad."
+  },
+  {
+    "id": 12,
+    "categoria": "Torno",
+    "titulo": "Recuperación de roscas (internas/externas)",
+    "detalle": "Recuperación de roscas dañadas para evitar reemplazo completo de la pieza.",
+    "imagen": "/galeria/roscas-01.png",
+    "alt": "Recuperación de rosca con trabajo de torno",
+    "incluye": [
+      "Evaluación del daño",
+      "Rectificación o recuperación",
+      "Verificación de ajuste con tuerca/ensamble",
+      "Acabado final"
+    ]
+  }
+]
